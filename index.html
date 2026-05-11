@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGIS Yogyakarta</title>
+
+    <!-- OpenLayers CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@latest/ol.css" />
+
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="header">
+      <h1>WebGIS Fasilitas Edukasi dan Ruang Publik Kota Yogyakarta</h1>
+
+      <p>Sistem Informasi Geospasial Berbasis Web menggunakan OpenLayers</p>
+
+      <p style="margin-top: 8px; font-size: 14px">Dibuat oleh: <b>Gita Arifah</b> | NIM: <b>24/543031/SV/25142</b></p>
+    </div>
+
+    <!-- Filter -->
+    <div id="filter">
+      <button data-cat="all">Semua</button>
+      <button data-cat="kampus">Kampus</button>
+      <button data-cat="landmark">Landmark</button>
+      <button data-cat="museum">Museum</button>
+      <button data-cat="ruang_publik">Ruang Publik</button>
+    </div>
+
+    <!-- Basemap -->
+    <div class="basemap-control">
+      <button id="osmBtn">OpenStreetMap</button>
+      <button id="satBtn">Satellite</button>
+    </div>
+
+    <!-- Toggle WMS -->
+    <div class="wms-control">
+      <button id="toggle-wms">Toggle WMS</button>
+    </div>
+
+    <!-- Peta -->
+    <div id="map"></div>
+
+    <!-- OpenLayers JS -->
+    <script src="https://cdn.jsdelivr.net/npm/ol@latest/dist/ol.js"></script>
+
+    <!-- JS sendiri -->
+    <script src="app.js"></script>
+  </body>
+</html>
